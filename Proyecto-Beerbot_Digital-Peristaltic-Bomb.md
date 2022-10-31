@@ -1,4 +1,4 @@
-# Proyecto Beerbot - .
+# Proyecto Beerbot -
 En esta página me dedicaré a hablar acerca de nuestro proyecto, Beerbot; y de la forma en la que implementaremos e utilizaremos una bomba peristáltica para manejar los líquidos a nuestro antojo.
 
 ***
