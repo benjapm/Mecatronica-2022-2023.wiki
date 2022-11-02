@@ -17,3 +17,5 @@ Este primer planteamiento fue el primero que nos pareció algo que podíamos log
 Esta, como ya digo, era una solución no muy mala, pero que nos complicaba muchísimo el diseño; y no nos permitiría tener la soltura que pretendíamos tener cuando pensamos esta idea, ya que una capsula para la botella debe estar hecha a medida, por lo que, por ejemplo, haría que solo funcionara para un tamaño de botella; y nosotros necesitabamos más.
 
 Y con la idea en la cabeza y tratando de ver con que más opciones podíamos contar, apareció ante mi una bomba peristáltica, una bomba de líquidos que funciona de la siguiente manera: cuenta con un servo en su interior que gira haciendo presion en diferentes puntos sobre un tubo de plástico por el que pasa el líquido, lo que lo mueve en la dirección, la forma, y la velocidad que deseásemos, al controlarse a través del servo de su interior.
+
+Usar esta bomba nos facilitaría enormemente la tarea que queremos conseguir, nos solucionaría gran parte de los problemas con los que íbamos a tener que lidiar, además de facilitar también el diseño del proyecto en general; e incluso abrirnos un nuevo abanico de opciones y posibilidades.
