@@ -19,3 +19,39 @@ Esta, como ya digo, era una solución no muy mala, pero que nos complicaba much�
 Y con la idea en la cabeza y tratando de ver con que más opciones podíamos contar, apareció ante mi una bomba peristáltica, una bomba de líquidos que funciona de la siguiente manera: cuenta con un servo en su interior que gira haciendo presion en diferentes puntos sobre un tubo de plástico por el que pasa el líquido, lo que lo mueve en la dirección, la forma, y la velocidad que deseásemos, al controlarse a través del servo de su interior.
 
 Usar esta bomba nos facilitaría enormemente la tarea que queremos conseguir, nos solucionaría gran parte de los problemas con los que íbamos a tener que lidiar, además de facilitar también el diseño del proyecto en general; e incluso abrirnos un nuevo abanico de opciones y posibilidades.
+
+***
+
+Escribo esto una semanas más tarde, habiendo avanzado ya con nuestro proyecto. Lo quiero escribir así para que se vea nuestro avance, las ideas que hemos ido teniendo, como hemos ido resolviendo los problemas...
+
+El primer aspecto que quiero comentar es que nuestro enfoque hacie el proyecto ha cambiado. Anteriormente hablé de como una bomba peristáltica iba a ser capaz de facilitarnos todos los aspectos de nuestra idea, diseño, programación... pero en resumen, no fue así. Pensamos esto en un principio; y en teoría iba a ser algo alcanzable, sin embargo, al ir haciendo diseños e intentar cuadrar todo, nos encontramos con otra multitud de problemas, el primero, el diseño, ya que por ejemplo incorporar un tubo retráctil que entrase y saliese de la botella es algo que a día de hoy no hemos conseguido hacer.
+
+Por esto, hemos vuelto a nuestras raíces, hemos vuelto al primer enfoque que le dimos, al que dándole más vueltas hemos conseguido hacer algo asequible para nosotros.
+
+Nuestro nueva perspectiva consiste en simplemente dos servos, hemos eliminado el tercero, que haria que la botella se levantara; y esto lo compensamos con un nuevo diseño. Este diseño nos permite colocar la botella en un lugar algo más elevado; y que así, con un simple movimiento de giro, seamos capaces de servir el contenido de la misma.
+
+Debemos cambiar tambien el método de sujección de la propia botella, para que al girar no se acabe precipitando al vacío; y se mantenga en su lugar, para despues volver a su posición inicial.
+
+Fuera de eso, tanto el soporte como la manera de girar el vaso serían exactamente iguales.
+
+Ahora bien, nos hemos dividido las tareas a relizar y yo haré más incapié en las que se me han asignado,o al menos he participado activamente; ya que son con las que he tenido que aprender de manera práctica y enfrentarme a los diferentes problemas que han ido surgiendo.
+
+La primera, el soporte del vaso. Esto supone crear "algo" que sea capaz de sujetar el vaso en una posición firme en un principio, pero que le otorgue cierta libertad para un segundo paso, tiene que ser capaz de girar sobre un eje para poderse inclinar. Me puse a hacer esta tarea antes de tener un vaso en concreto con el que fuéramos a realizar tanto las pruebas como la presentación, lo que me llevó a tener que cambiar parámetros de este diseño cuando lo adquirimos, lo cual es algo bastante liviano gracias a las restricciones de FreeCAD, que permite cambiar parámetros de este tipo de manera muy accesible y sencilla, aun ya teniendo la figura al completo.
+
+%foto de primer diseño soporte vaso
+
+Este fue mi primer modelo. Resuelve la problemática de contener el vaso, al contar con una estructura personalizada para nuestro modelo de vaso en concreto, que lo contiene hasta la mitad de su altura, lo que pensamos que será suficiente; y este soporte cuenta con un eje en la parte superior, lo que resuelve, junto con ese pequeño cilindro colocado en un extremo, donde colocaremos la corona del servo; el dilema de como sujetarlo a la vez que permitimos el giro.
+
+No obstante, aunque este diseño cumpla con nuestros requerimientos, puede perfeccionarse.
+
+El primer punto a cambiar se encuentra en ese cilindro lateral, que será donde esta figura se una con el propio servo. La manera en la que anclar la corona del servo a esta parte del modelo era incierta; y la resolvimos haciendo una foto a la corona, calcando su silueta en Inkscape, extruyendo este calcado en FreeCAD y recortando esta extrusión en ese cilindo lateral. Gracias a esto conseguimos tener una representación fiel a la realidad de la corona del servo hecha un hueco en la figura, en la que, por tanto, se puede introducir. Así logramos transmitir el movimiento, a falta de comprobarlo en la vida real, donde quizá nos acabe haciendo falta otro tipo de sujección extra.
+
+Otro aspecto a retocar fue el propio soporte del vaso, esa estructura en la que introducirlo. Esta primera estructura es algo muy grande, lo que lo hace lento y tedioso de imprimir en 3D; y con una nueva aproximación menos precisa, menos única para nuestro vaso en concreto; podría incluso funcionar correctamente con un vaso parecido. Esto lo resolví haciendo de este soporte un anillo, en lugar de la "maceta" que había antes. La función es exactamente la misma; y la cumple exactamente de la misma manera.
+
+%foto soporte vaso anillo + corona
+
+Esta parecia un gran modelo, pero una vez lo tuvimos todo impreso, las medidas no cuadraban, el vaso era demasiado grande para el diámetro del anillo; y los ejes sobre los que gira, demasiado finos para el peso del vaso, por lo que, con estos pequeños retoques, esperamos que funcione.
+
+%foto soporte vaso anillo + corona v2
+
+Otra de las tareas que se me encomendaron era el laminado e impresión 3D de todas las figuras que requiramos, ya que cuento con una de estas impresoras en mi domicilio, lo que me abre muchas posibilidades en este aspecto, ya que, al contrario quizá que imprimiendolo en otro lugar; cuento con total control sobre todos los aspectos, tanto de modelado como de impresión. La contraparte a esto es que también soy la persona que tiene que lidiar con todos los problemas que ocurran en este proceso, ya digo, tanto de laminación, con el programa para hacerlo.
