@@ -56,6 +56,10 @@ Esta parecía un gran modelo, pero una vez lo tuvimos todo impreso, las medidas 
 
 %foto soporte vaso anillo + corona v2
 
+En efecto, de esta manera funcionaba, pero no exactamente como queríamos, ya que al montar todo el mecanismo, la botella y el vaso no estaban alineados como pretendíamos que lo estuvieran; y además ahora sobraba diámetro del soporte, en si, del vaso.
+
+Resolvimos ambas problemáticas con una idea que tenia en la recámara, un anillo interior al de la figura, en este caso con silicona, que redujera el diámetro a la vez que proporcionaba más sujeción al vaso de la que teníamos. Hice esto primero con un folio y una pistola de silicona, luego con un anillo auxialiar que colocarle, que pudiera ir a la vez relleno de esta silicona.
+
 ## Impresión 3D
 
 Otra de las tareas que se me encomendaron era el laminado e impresión 3D de todas las figuras que requiramos, ya que cuento con una de estas impresoras en mi hogar, lo que me abre muchas posibilidades en este aspecto, ya que, al contrario quizá que imprimiendolo en otro lugar; cuento con total control sobre todos los aspectos, tanto de modelado como de impresión. La contraparte a esto es que también soy la persona que tiene que lidiar con todos los problemas que ocurran en este proceso, ya digo, tanto de laminación, con el programa para hacerlo.
