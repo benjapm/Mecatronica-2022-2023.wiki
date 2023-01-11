@@ -66,9 +66,11 @@ Otra de las tareas que se me encomendaron era el laminado e impresión 3D de tod
 
 Esta tarea, sinceramente, me ha forzado a enfrentarme a todas los problemas con los que me había topado al intentar alguna impresión en 3D; y que antes había podido evitar, de lo cual me alegro; ya que he aprendido muchísimo en cualquiera de estos aspectos.
 
-Estos problemas los voy a dividir, para asi poder hablar de ellos en conjunto; y como los he intentado resolver; ya que si fuera de manera individual, tendría fallos para llenar una página entera.
+Estos problemas los voy a dividir, para así poder hablar de ellos en conjunto; y como los he intentado resolver.
 
-### Laminador
+### Laminación e impresión
+
+Lo primero a hacer para imprimir una pieza en 3D es el diseño, teniendo esa parte resuelta pasas al laminador.
 
 El laminador es un programa cuya función es transformar un objeto diseñado en 3D en, como su propio nombre dice; láminas, láminas que se traducen en instrucciones que una impresora 3D puede leer y seguir. Estamos hablando del formato .gcode.
 
@@ -80,13 +82,9 @@ El programa en si es muy intuitivo y fácil de manejar, con un simple vistazo se
 
 Por supuesto que esta customización es maravillosa, pero requiere, o bien saber lo que estás haciendo, o bien prueba y error hasta conseguir una impresión de la calidad deseada.
 
-Por comentar por encima mis ajustes finales:
-- Existen diferentes tipos de soportes sobre los que se imprimen las figuras, los cuales está muy bien conocer para ir cambiando según lo que el objeto requiera, hay algunos que ofrecen mas sujección, a cambio, por supuesto de mas espacio y mas tiempo de impresion(lo que supone más material); y otros que son completamente opuestos, ofrecen poca sujección, pero se imprimen mucho mas rápido y apenas ocupan espacio(menos material)
+Por comentar por encima mis ajustes y lo que he aprendido:
+- Existen diferentes tipos de soportes sobre los que se imprimen las figuras, los cuales está muy bien conocer para ir cambiando según lo que el objeto requiera, hay algunos que ofrecen mas sujeción, a cambio, por supuesto de mas espacio y mas tiempo de impresión(lo que supone más material); y otros que son completamente opuestos, ofrecen poca sujeción, pero se imprimen mucho mas rápido y apenas ocupan espacio(menos material)
 - Habilitar la retracción cuando hay un movimiento en el eje z es una muy buena idea, para evitar que se queden muchos pequeños hilos de filamento pegados al extrusor cuando se realiza un movimiento de este tipo.
-- Para mi impresora en concreto, me fije en que en cada comienzo de la impresión, el extrusor, aún estando a la temperatura indicada, no imprimia desde el principio de la misma, el filamento tardaba en salir del extrusor, mientras la impresora avanzaba sin compasión en el recorrido del objeto, por lo que el comienzo no se realizaba, y esto lo he solucionado gracias tambien a los ajustes de Cura, en los que puedes configurar lo que deseees que haga la impresora, tnato al principio como al final de la impresión. Configuré este apartado para que, al comienzo de la impresión el extrusor se moviera por el borde de la cama, haciendo una simple linea recta en ella, luego se levanta y comienza a imprimir la figura en si; y gracias a este pequeño ajuste, me aseguraba de que, aunque la línea no se hiciera bien, cuando llega a la parte que importa, la figura; tanto como el extrusor como el filamento están ya listos y funcionando a la perfección.
+- Para mi impresora en concreto, me fije en que en cada comienzo de la impresión, el extrusor, aún estando a la temperatura indicada, no imprimia desde el principio de la misma, el filamento tardaba en salir del extrusor, mientras la impresora avanzaba sin compasión en el recorrido del objeto, por lo que el comienzo no se realizaba, y esto lo he solucionado gracias tambien a los ajustes de Cura, en los que puedes configurar lo que deseees que haga la impresora, tnato al principio como al final de la impresión. Configuré este apartado para que, al comienzo de la impresión el extrusor se moviera por el borde de la cama, haciendo una simple línea recta en ella, luego se levanta y comienza a imprimir la figura en si; y gracias a este pequeño ajuste, me aseguraba de que, aunque la línea no se hiciera bien, cuando llega a la parte que importa, la figura; tanto como el extrusor como el filamento están ya listos y funcionando a la perfección.
 
-Y aquí es donde comienzan los problemas
 
-### Impresión
-
-Personalmente, lo único que había impreso eran pequeñas figuras decorativas; cuyos fallos de impresión evitaba culpando el modelo y no intentando ajustar mejor los ajustes de impresión. Ahora no podía hacer eso, tenía que solucionarlos.
