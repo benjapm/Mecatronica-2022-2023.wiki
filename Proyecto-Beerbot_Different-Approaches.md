@@ -3,7 +3,7 @@ En esta página me dedicaré a hablar acerca de nuestro proyecto, Beerbot; y de 
 
 ***
 
-## Beerbot
+# Beerbot
 Para nuestro proyecto, "Beerbot", de ahora en adelante, el proyecto; queremos crear un robot que sea capaz de servir bebidas en un vaso.
 
 Es una idea divertida y atractiva para nosotros, lo que nos motiva a hacerlo de la mejor y más ambiciosa forma posible, aún así, hemos planteado desde la primera chispa de la idea que será un proyecto con el que empezaremos despacio y de forma humilde, planteando pequeños objetivos menos ambiciosos en comparación a todo lo que nos gustaría conseguir; y al ir logrando realizar estos objetivos, iremos añadiendo y modificando nuevas funciones.
