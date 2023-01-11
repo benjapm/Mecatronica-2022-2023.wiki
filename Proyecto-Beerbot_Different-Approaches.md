@@ -40,7 +40,9 @@ Ahora bien, nos hemos dividido las tareas a realizar y yo haré más hincapié e
 
 La primera, el soporte del vaso. Esto supone crear "algo" que sea capaz de sujetar el vaso en una posición firme en un principio, pero que le otorgue cierta libertad para un segundo paso, tiene que ser capaz de girar sobre un eje para poderse inclinar. Me puse a hacer esta tarea antes de tener un vaso en concreto con el que fuéramos a realizar tanto las pruebas como la presentación, lo que me llevó a tener que cambiar parámetros de este diseño cuando lo adquirimos, lo cual es algo bastante liviano gracias a las restricciones de FreeCAD, que permite cambiar parámetros de este tipo de manera muy accesible y sencilla, aun ya teniendo la figura al completo.
 
-%foto de primer diseño soporte vaso
+<p align="center">
+<img src="https://github.com/benjapm/Mecatronica-2022-2023/blob/main/FreeCAD-dise%C3%B1o_3d/Im%C3%A1genes_wiki/svaso1.PNG" alt="svaso1" width="1200"/>
+</p>
 
 Este fue mi primer modelo. Resuelve la problemática de contener el vaso, al contar con una estructura personalizada para nuestro modelo de vaso en concreto, que lo contiene hasta la mitad de su altura, lo que pensamos que será suficiente; y este soporte cuenta con un eje en la parte superior, lo que resuelve, junto con ese pequeño cilindro colocado en un extremo, donde colocaremos la corona del servo; el dilema de como sujetarlo a la vez que permitimos el giro.
 
@@ -50,15 +52,24 @@ El primer punto a cambiar se encuentra en ese cilindro lateral, que será donde 
 
 Otro aspecto a retocar fue el propio soporte del vaso, esa estructura en la que introducirlo. Esta primera estructura es algo muy grande, lo que lo hace lento y tedioso de imprimir en 3D; y con una nueva aproximación menos precisa, menos única para nuestro vaso en concreto; podría incluso funcionar correctamente con un vaso parecido. Esto lo resolví haciendo de este soporte un anillo, en lugar de la "maceta" que había antes. La función es exactamente la misma; y la cumple exactamente de la misma manera.
 
-%foto soporte vaso anillo + corona
+<p align="center">
+<img src="https://github.com/benjapm/Mecatronica-2022-2023/blob/main/FreeCAD-dise%C3%B1o_3d/Im%C3%A1genes_wiki/svaso2.png" alt="svaso2" width="1200"/>
+</p>
 
 Esta parecía un gran modelo, pero una vez lo tuvimos todo impreso, las medidas no cuadraban, el vaso era demasiado grande para el diámetro del anillo; y los ejes sobre los que gira, demasiado finos para el peso del vaso, por lo que, con estos pequeños retoques, esperamos que funcione.
+Después de varias versiones intermedias, acabe con esto:
 
-%foto soporte vaso anillo + corona v2
+<p align="center">
+<img src="https://github.com/benjapm/Mecatronica-2022-2023/blob/main/FreeCAD-dise%C3%B1o_3d/Im%C3%A1genes_wiki/svaso3.png" alt="svaso3" width="1200"/>
+</p>
 
 En efecto, de esta manera funcionaba, pero no exactamente como queríamos, ya que al montar todo el mecanismo, la botella y el vaso no estaban alineados como pretendíamos que lo estuvieran; y además ahora sobraba diámetro del soporte, en si, del vaso.
 
-Resolvimos ambas problemáticas con una idea que tenia en la recámara, un anillo interior al de la figura, en este caso con silicona, que redujera el diámetro a la vez que proporcionaba más sujeción al vaso de la que teníamos. Hice esto primero con un folio y una pistola de silicona, luego con un anillo auxialiar que colocarle, que pudiera ir a la vez relleno de esta silicona.
+Resolvimos ambas problemáticas con una idea que tenia en la recámara, un anillo interior al de la figura, en este caso con silicona, que redujera el diámetro a la vez que proporcionaba más sujeción al vaso de la que teníamos. Hice esto primero con un folio y una pistola de silicona, al ver que cumplía su función, diseñé un anillo auxiliar que colocarle a la pieza que ya tenía, que pudiera ir a la vez rellena de esta silicona.
+
+<p align="center">
+<img src="https://github.com/benjapm/Mecatronica-2022-2023/blob/main/FreeCAD-dise%C3%B1o_3d/Im%C3%A1genes_wiki/svaso4.png" alt="svaso4" width="1200"/>
+</p>
 
 ## Impresión 3D
 
@@ -76,16 +87,27 @@ El laminador es un programa cuya función es transformar un objeto diseñado en 
 
 El laminador que he utilizado es uno de software libre, Cura.
 
---captura cura?
+<p align="center">
+<img src="https://github.com/benjapm/Mecatronica-2022-2023/blob/main/FreeCAD-dise%C3%B1o_3d/Im%C3%A1genes_wiki/Captura-cura.PNG" alt="cura" width="1200"/>
+</p>
 
 El programa en si es muy intuitivo y fácil de manejar, con un simple vistazo se es capaz de reescalar el objeto, moverlo, girarlo... pero también; ya mirando mas en detalle, este programa es increíblemente customizable, para poder así adaptarse a cualquier impresora; cambiando parámetros para conseguir una impresión perfecta, parámetros que van desde la temperatura de la cama o el extrusor de la impresora, como a la retracción que debe hacer el extrusor cada vez que haya un movimiento en un eje determinado, como cambiar la velocidad de extrusión en determinadas capas.
 
 Por supuesto que esta customización es maravillosa, pero requiere, o bien saber lo que estás haciendo, o bien prueba y error hasta conseguir una impresión de la calidad deseada.
 
 Por comentar por encima mis ajustes y lo que he aprendido:
-- Existen diferentes tipos de soportes sobre los que se imprimen las figuras, los cuales está muy bien conocer para ir cambiando según lo que el objeto requiera, hay algunos que ofrecen mas sujeción, a cambio, por supuesto de mas espacio y mas tiempo de impresión(lo que supone más material); y otros que son completamente opuestos, ofrecen poca sujeción, pero se imprimen mucho mas rápido y apenas ocupan espacio(menos material)
+- Existen diferentes tipos de soportes sobre los que se imprimen las figuras, los cuales está muy bien conocer para ir cambiando según lo que el objeto requiera, hay algunos que ofrecen mas sujeción, a cambio, por supuesto de mas espacio y mas tiempo de impresión(lo que supone más material); y otros que son completamente opuestos, ofrecen poca sujeción, pero se imprimen mucho mas rápido y apenas ocupan espacio(menos material).
+
 - Habilitar la retracción cuando hay un movimiento en el eje z es una muy buena idea, para evitar que se queden muchos pequeños hilos de filamento pegados al extrusor cuando se realiza un movimiento de este tipo.
+
 - Para mi impresora en concreto, me fije en que en cada comienzo de la impresión, el extrusor, aún estando a la temperatura indicada, no imprimía desde el principio de la misma, el filamento tardaba en salir del extrusor, mientras la impresora avanzaba sin compasión en el recorrido del objeto, por lo que el comienzo no se realizaba, y esto lo he solucionado gracias también a los ajustes de Cura, en los que puedes configurar lo que desees que haga la impresora, tanto al principio como al final de la impresión. Configuré este apartado para que, al comienzo de la impresión el extrusor se moviera por el borde de la cama, haciendo una simple línea recta en ella, luego se levanta y comienza a imprimir la figura en si; y gracias a este pequeño ajuste, me aseguraba de que, aunque la línea no se hiciera bien, cuando llega a la parte que importa, la figura; tanto como el extrusor como el filamento están ya listos y funcionando a la perfección.
+
+- Dado que lo importante es que la impresión sea lo más perfecta posible, es primordial adecuar los ajustes a tu impresora, existen muchos modelos, y cada vez más, y las pequeñas diferencias que hay entre ellas marcan realmente si el modelo se imprimirá bien o no. Esto hace que merezca mucho la pena conocer tu impresora. Aunque eso si, como dije antes, si estás entrando en este mundillo, no queda otra que hacerlo a base de prueba y error y con las ganas suficientes, para irla ajustando poco a poco y que tus impresiones acaben con una notable calidad. En mi experiencia, recomiendo a más no poder crear un perfil para tu impresora en el que guardar todos los ajustes. Esto ahorra muchísimas perdidas de tiempo y por ende, de material, con algo tan simple como configurar los límites de impresión de tu impresora(alto, largo, fondo), por ejemplo.
+
+
+<p align="center">
+<img src="https://github.com/benjapm/Mecatronica-2022-2023/blob/main/FreeCAD-dise%C3%B1o_3d/Im%C3%A1genes_wiki/Captura-cura-config.PNG" alt="curaconfig" width="1200"/>
+</p>
 
 ### Impresora
 
